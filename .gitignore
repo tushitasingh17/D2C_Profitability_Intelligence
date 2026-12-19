@@ -1,0 +1,8 @@
+data/velora_bi.db
+data/processed/clean_for_mysql/
+~$*.xlsx
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
