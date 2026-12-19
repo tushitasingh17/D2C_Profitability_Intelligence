@@ -1,0 +1,265 @@
+cost_id,cost_month,cost_category,cost_subcategory,cost_type,amount,notes,is_synthetic
+OPX00001,2024-12-01,Salaries,Leadership & Product,Fixed,111647.04,Annual appraisal & product lead hire,1
+OPX00002,2024-12-01,Salaries,Brand & Marketing Team,Fixed,75735.63,Added performance marketer,1
+OPX00003,2024-12-01,Salaries,Engineering & Analytics,Fixed,64278.72,BI analyst & Shopify dev,1
+OPX00004,2024-12-01,Salaries,Ops & Customer Support,Fixed,52005.57,Added CS reps for Diwali volume,1
+OPX00005,2024-12-01,Rent & Warehousing,Mumbai Office & Central WH,Fixed,42215.39,Lease escalation,1
+OPX00006,2024-12-01,Rent & Warehousing,Delhi Hub 3PL Retainer,Fixed,15915.4,Expanded North Hub Sep 2025,1
+OPX00007,2024-12-01,Software & SaaS,"E-commerce, ERP & Analytics Stack",Fixed,22017.59,Added BI & WMS tier Jan 2026,1
+OPX00008,2024-12-01,Software & SaaS,"CRM, WhatsApp & Email Tools",Fixed,11855.47,Scaled contact list,1
+OPX00009,2024-12-01,Agency & Creative Retainers,Design & Video Production,Fixed,18087.21,UGC editing retainer,1
+OPX00010,2024-12-01,"Legal, Audit & Compliance","GST, CA & Lab Testing",Fixed,9117.45,Statutory compliance,1
+OPX00011,2024-12-01,Other Overhead,"Utilities, Insurance & Misc",Fixed,7973.5,Office & transit insurance,1
+OPX00012,2025-01-01,Salaries,Leadership & Product,Fixed,110685.06,,1
+OPX00013,2025-01-01,Salaries,Brand & Marketing Team,Fixed,74989.89,,1
+OPX00014,2025-01-01,Salaries,Engineering & Analytics,Fixed,63863.34,,1
+OPX00015,2025-01-01,Salaries,Ops & Customer Support,Fixed,51698.95,,1
+OPX00016,2025-01-01,Rent & Warehousing,Mumbai Office & Central WH,Fixed,42280.08,,1
+OPX00017,2025-01-01,Rent & Warehousing,Delhi Hub 3PL Retainer,Fixed,15937.02,,1
+OPX00018,2025-01-01,Software & SaaS,"E-commerce, ERP & Analytics Stack",Fixed,22018.32,,1
+OPX00019,2025-01-01,Software & SaaS,"CRM, WhatsApp & Email Tools",Fixed,11894.5,,1
+OPX00020,2025-01-01,Agency & Creative Retainers,Design & Video Production,Fixed,18005.34,,1
+OPX00021,2025-01-01,"Legal, Audit & Compliance","GST, CA & Lab Testing",Fixed,8918.78,,1
+OPX00022,2025-01-01,Other Overhead,"Utilities, Insurance & Misc",Fixed,7880.53,,1
+OPX00023,2025-02-01,Salaries,Leadership & Product,Fixed,113299.18,,1
+OPX00024,2025-02-01,Salaries,Brand & Marketing Team,Fixed,74861.38,,1
+OPX00025,2025-02-01,Salaries,Engineering & Analytics,Fixed,63526.91,,1
+OPX00026,2025-02-01,Salaries,Ops & Customer Support,Fixed,52373.72,,1
+OPX00027,2025-02-01,Rent & Warehousing,Mumbai Office & Central WH,Fixed,42455.98,,1
+OPX00028,2025-02-01,Rent & Warehousing,Delhi Hub 3PL Retainer,Fixed,16186.0,,1
+OPX00029,2025-02-01,Software & SaaS,"E-commerce, ERP & Analytics Stack",Fixed,21739.89,,1
+OPX00030,2025-02-01,Software & SaaS,"CRM, WhatsApp & Email Tools",Fixed,12039.28,,1
+OPX00031,2025-02-01,Agency & Creative Retainers,Design & Video Production,Fixed,18073.57,,1
+OPX00032,2025-02-01,"Legal, Audit & Compliance","GST, CA & Lab Testing",Fixed,8938.59,,1
+OPX00033,2025-02-01,Other Overhead,"Utilities, Insurance & Misc",Fixed,8115.1,,1
+OPX00034,2025-03-01,Salaries,Leadership & Product,Fixed,113331.34,,1
+OPX00035,2025-03-01,Salaries,Brand & Marketing Team,Fixed,76069.71,,1
+OPX00036,2025-03-01,Salaries,Engineering & Analytics,Fixed,64410.12,,1
+OPX00037,2025-03-01,Salaries,Ops & Customer Support,Fixed,51424.36,,1
+OPX00038,2025-03-01,Rent & Warehousing,Mumbai Office & Central WH,Fixed,42448.53,,1
+OPX00039,2025-03-01,Rent & Warehousing,Delhi Hub 3PL Retainer,Fixed,16128.28,,1
+OPX00040,2025-03-01,Software & SaaS,"E-commerce, ERP & Analytics Stack",Fixed,22089.5,,1
+OPX00041,2025-03-01,Software & SaaS,"CRM, WhatsApp & Email Tools",Fixed,12065.22,,1
+OPX00042,2025-03-01,Agency & Creative Retainers,Design & Video Production,Fixed,17788.14,,1
+OPX00043,2025-03-01,"Legal, Audit & Compliance","GST, CA & Lab Testing",Fixed,9010.92,,1
+OPX00044,2025-03-01,Other Overhead,"Utilities, Insurance & Misc",Fixed,7955.54,,1
+OPX00045,2025-04-01,Salaries,Leadership & Product,Fixed,113093.34,,1
+OPX00046,2025-04-01,Salaries,Brand & Marketing Team,Fixed,75071.78,,1
+OPX00047,2025-04-01,Salaries,Engineering & Analytics,Fixed,64503.07,,1
+OPX00048,2025-04-01,Salaries,Ops & Customer Support,Fixed,52225.07,,1
+OPX00049,2025-04-01,Rent & Warehousing,Mumbai Office & Central WH,Fixed,41497.76,,1
+OPX00050,2025-04-01,Rent & Warehousing,Delhi Hub 3PL Retainer,Fixed,16205.15,,1
+OPX00051,2025-04-01,Software & SaaS,"E-commerce, ERP & Analytics Stack",Fixed,21852.34,,1
+OPX00052,2025-04-01,Software & SaaS,"CRM, WhatsApp & Email Tools",Fixed,11984.71,,1
+OPX00053,2025-04-01,Agency & Creative Retainers,Design & Video Production,Fixed,17867.91,,1
+OPX00054,2025-04-01,"Legal, Audit & Compliance","GST, CA & Lab Testing",Fixed,8980.74,,1
+OPX00055,2025-04-01,Other Overhead,"Utilities, Insurance & Misc",Fixed,7970.46,,1
+OPX00056,2025-05-01,Salaries,Leadership & Product,Fixed,130949.03,,1
+OPX00057,2025-05-01,Salaries,Brand & Marketing Team,Fixed,98483.59,,1
+OPX00058,2025-05-01,Salaries,Engineering & Analytics,Fixed,84573.51,,1
+OPX00059,2025-05-01,Salaries,Ops & Customer Support,Fixed,66284.75,,1
+OPX00060,2025-05-01,Rent & Warehousing,Mumbai Office & Central WH,Fixed,45960.75,,1
+OPX00061,2025-05-01,Rent & Warehousing,Delhi Hub 3PL Retainer,Fixed,23880.33,,1
+OPX00062,2025-05-01,Software & SaaS,"E-commerce, ERP & Analytics Stack",Fixed,29091.02,,1
+OPX00063,2025-05-01,Software & SaaS,"CRM, WhatsApp & Email Tools",Fixed,16669.63,,1
+OPX00064,2025-05-01,Agency & Creative Retainers,Design & Video Production,Fixed,23340.11,,1
+OPX00065,2025-05-01,"Legal, Audit & Compliance","GST, CA & Lab Testing",Fixed,10670.99,,1
+OPX00066,2025-05-01,Other Overhead,"Utilities, Insurance & Misc",Fixed,9782.81,,1
+OPX00067,2025-06-01,Salaries,Leadership & Product,Fixed,129826.11,,1
+OPX00068,2025-06-01,Salaries,Brand & Marketing Team,Fixed,96542.42,,1
+OPX00069,2025-06-01,Salaries,Engineering & Analytics,Fixed,86928.04,,1
+OPX00070,2025-06-01,Salaries,Ops & Customer Support,Fixed,67239.02,,1
+OPX00071,2025-06-01,Rent & Warehousing,Mumbai Office & Central WH,Fixed,46046.08,,1
+OPX00072,2025-06-01,Rent & Warehousing,Delhi Hub 3PL Retainer,Fixed,23780.82,,1
+OPX00073,2025-06-01,Software & SaaS,"E-commerce, ERP & Analytics Stack",Fixed,28946.14,,1
+OPX00074,2025-06-01,Software & SaaS,"CRM, WhatsApp & Email Tools",Fixed,16456.15,,1
+OPX00075,2025-06-01,Agency & Creative Retainers,Design & Video Production,Fixed,23362.87,,1
+OPX00076,2025-06-01,"Legal, Audit & Compliance","GST, CA & Lab Testing",Fixed,10600.58,,1
+OPX00077,2025-06-01,Other Overhead,"Utilities, Insurance & Misc",Fixed,9856.28,,1
+OPX00078,2025-07-01,Salaries,Leadership & Product,Fixed,129341.84,,1
+OPX00079,2025-07-01,Salaries,Brand & Marketing Team,Fixed,96684.52,,1
+OPX00080,2025-07-01,Salaries,Engineering & Analytics,Fixed,85930.25,,1
+OPX00081,2025-07-01,Salaries,Ops & Customer Support,Fixed,66845.98,,1
+OPX00082,2025-07-01,Rent & Warehousing,Mumbai Office & Central WH,Fixed,45624.74,,1
+OPX00083,2025-07-01,Rent & Warehousing,Delhi Hub 3PL Retainer,Fixed,24051.56,,1
+OPX00084,2025-07-01,Software & SaaS,"E-commerce, ERP & Analytics Stack",Fixed,28815.31,,1
+OPX00085,2025-07-01,Software & SaaS,"CRM, WhatsApp & Email Tools",Fixed,16803.72,,1
+OPX00086,2025-07-01,Agency & Creative Retainers,Design & Video Production,Fixed,23332.38,,1
+OPX00087,2025-07-01,"Legal, Audit & Compliance","GST, CA & Lab Testing",Fixed,10735.98,,1
+OPX00088,2025-07-01,Other Overhead,"Utilities, Insurance & Misc",Fixed,9630.73,,1
+OPX00089,2025-08-01,Salaries,Leadership & Product,Fixed,127360.76,,1
+OPX00090,2025-08-01,Salaries,Brand & Marketing Team,Fixed,97320.3,,1
+OPX00091,2025-08-01,Salaries,Engineering & Analytics,Fixed,84834.96,,1
+OPX00092,2025-08-01,Salaries,Ops & Customer Support,Fixed,67521.98,,1
+OPX00093,2025-08-01,Rent & Warehousing,Mumbai Office & Central WH,Fixed,46173.5,,1
+OPX00094,2025-08-01,Rent & Warehousing,Delhi Hub 3PL Retainer,Fixed,23946.68,,1
+OPX00095,2025-08-01,Software & SaaS,"E-commerce, ERP & Analytics Stack",Fixed,29206.29,,1
+OPX00096,2025-08-01,Software & SaaS,"CRM, WhatsApp & Email Tools",Fixed,16489.09,,1
+OPX00097,2025-08-01,Agency & Creative Retainers,Design & Video Production,Fixed,23384.2,,1
+OPX00098,2025-08-01,"Legal, Audit & Compliance","GST, CA & Lab Testing",Fixed,10474.91,,1
+OPX00099,2025-08-01,Other Overhead,"Utilities, Insurance & Misc",Fixed,9638.62,,1
+OPX00100,2025-09-01,Salaries,Leadership & Product,Fixed,127496.26,Annual appraisal & product lead hire,1
+OPX00101,2025-09-01,Salaries,Brand & Marketing Team,Fixed,97898.82,Added performance marketer,1
+OPX00102,2025-09-01,Salaries,Engineering & Analytics,Fixed,86575.61,BI analyst & Shopify dev,1
+OPX00103,2025-09-01,Salaries,Ops & Customer Support,Fixed,66641.7,Added CS reps for Diwali volume,1
+OPX00104,2025-09-01,Rent & Warehousing,Mumbai Office & Central WH,Fixed,45658.58,Lease escalation,1
+OPX00105,2025-09-01,Rent & Warehousing,Delhi Hub 3PL Retainer,Fixed,24018.14,Expanded North Hub Sep 2025,1
+OPX00106,2025-09-01,Software & SaaS,"E-commerce, ERP & Analytics Stack",Fixed,29470.51,Added BI & WMS tier Jan 2026,1
+OPX00107,2025-09-01,Software & SaaS,"CRM, WhatsApp & Email Tools",Fixed,16469.35,Scaled contact list,1
+OPX00108,2025-09-01,Agency & Creative Retainers,Design & Video Production,Fixed,23291.38,UGC editing retainer,1
+OPX00109,2025-09-01,"Legal, Audit & Compliance","GST, CA & Lab Testing",Fixed,10778.17,Statutory compliance,1
+OPX00110,2025-09-01,Other Overhead,"Utilities, Insurance & Misc",Fixed,9718.33,Office & transit insurance,1
+OPX00111,2025-10-01,Salaries,Leadership & Product,Fixed,129598.28,,1
+OPX00112,2025-10-01,Salaries,Brand & Marketing Team,Fixed,96116.84,,1
+OPX00113,2025-10-01,Salaries,Engineering & Analytics,Fixed,85279.64,,1
+OPX00114,2025-10-01,Salaries,Ops & Customer Support,Fixed,67015.5,,1
+OPX00115,2025-10-01,Rent & Warehousing,Mumbai Office & Central WH,Fixed,45981.39,,1
+OPX00116,2025-10-01,Rent & Warehousing,Delhi Hub 3PL Retainer,Fixed,23658.48,,1
+OPX00117,2025-10-01,Software & SaaS,"E-commerce, ERP & Analytics Stack",Fixed,29050.31,,1
+OPX00118,2025-10-01,Software & SaaS,"CRM, WhatsApp & Email Tools",Fixed,16408.64,,1
+OPX00119,2025-10-01,Agency & Creative Retainers,Design & Video Production,Fixed,23077.27,,1
+OPX00120,2025-10-01,"Legal, Audit & Compliance","GST, CA & Lab Testing",Fixed,10616.54,,1
+OPX00121,2025-10-01,Other Overhead,"Utilities, Insurance & Misc",Fixed,9825.64,,1
+OPX00122,2025-11-01,Salaries,Leadership & Product,Fixed,128845.68,,1
+OPX00123,2025-11-01,Salaries,Brand & Marketing Team,Fixed,98531.3,,1
+OPX00124,2025-11-01,Salaries,Engineering & Analytics,Fixed,86238.22,,1
+OPX00125,2025-11-01,Salaries,Ops & Customer Support,Fixed,67343.6,,1
+OPX00126,2025-11-01,Rent & Warehousing,Mumbai Office & Central WH,Fixed,46677.13,,1
+OPX00127,2025-11-01,Rent & Warehousing,Delhi Hub 3PL Retainer,Fixed,23728.46,,1
+OPX00128,2025-11-01,Software & SaaS,"E-commerce, ERP & Analytics Stack",Fixed,29291.26,,1
+OPX00129,2025-11-01,Software & SaaS,"CRM, WhatsApp & Email Tools",Fixed,16403.9,,1
+OPX00130,2025-11-01,Agency & Creative Retainers,Design & Video Production,Fixed,23263.63,,1
+OPX00131,2025-11-01,"Legal, Audit & Compliance","GST, CA & Lab Testing",Fixed,10674.8,,1
+OPX00132,2025-11-01,Other Overhead,"Utilities, Insurance & Misc",Fixed,9802.27,,1
+OPX00133,2025-12-01,Salaries,Leadership & Product,Fixed,130589.03,,1
+OPX00134,2025-12-01,Salaries,Brand & Marketing Team,Fixed,96478.31,,1
+OPX00135,2025-12-01,Salaries,Engineering & Analytics,Fixed,85119.04,,1
+OPX00136,2025-12-01,Salaries,Ops & Customer Support,Fixed,66518.57,,1
+OPX00137,2025-12-01,Rent & Warehousing,Mumbai Office & Central WH,Fixed,45852.2,,1
+OPX00138,2025-12-01,Rent & Warehousing,Delhi Hub 3PL Retainer,Fixed,23889.27,,1
+OPX00139,2025-12-01,Software & SaaS,"E-commerce, ERP & Analytics Stack",Fixed,28936.82,,1
+OPX00140,2025-12-01,Software & SaaS,"CRM, WhatsApp & Email Tools",Fixed,16794.8,,1
+OPX00141,2025-12-01,Agency & Creative Retainers,Design & Video Production,Fixed,23406.81,,1
+OPX00142,2025-12-01,"Legal, Audit & Compliance","GST, CA & Lab Testing",Fixed,10521.99,,1
+OPX00143,2025-12-01,Other Overhead,"Utilities, Insurance & Misc",Fixed,9845.19,,1
+OPX00144,2026-01-01,Salaries,Leadership & Product,Fixed,145178.53,Annual appraisal & product lead hire,1
+OPX00145,2026-01-01,Salaries,Brand & Marketing Team,Fixed,118606.28,Added performance marketer,1
+OPX00146,2026-01-01,Salaries,Engineering & Analytics,Fixed,104845.11,BI analyst & Shopify dev,1
+OPX00147,2026-01-01,Salaries,Ops & Customer Support,Fixed,79908.02,Added CS reps for Diwali volume,1
+OPX00148,2026-01-01,Rent & Warehousing,Mumbai Office & Central WH,Fixed,50100.67,Lease escalation,1
+OPX00149,2026-01-01,Rent & Warehousing,Delhi Hub 3PL Retainer,Fixed,30638.93,Expanded North Hub Sep 2025,1
+OPX00150,2026-01-01,Software & SaaS,"E-commerce, ERP & Analytics Stack",Fixed,35560.6,Added BI & WMS tier Jan 2026,1
+OPX00151,2026-01-01,Software & SaaS,"CRM, WhatsApp & Email Tools",Fixed,20444.08,Scaled contact list,1
+OPX00152,2026-01-01,Agency & Creative Retainers,Design & Video Production,Fixed,28071.02,UGC editing retainer,1
+OPX00153,2026-01-01,"Legal, Audit & Compliance","GST, CA & Lab Testing",Fixed,12059.77,Statutory compliance,1
+OPX00154,2026-01-01,Other Overhead,"Utilities, Insurance & Misc",Fixed,11367.48,Office & transit insurance,1
+OPX00155,2026-02-01,Salaries,Leadership & Product,Fixed,144505.83,,1
+OPX00156,2026-02-01,Salaries,Brand & Marketing Team,Fixed,116162.18,,1
+OPX00157,2026-02-01,Salaries,Engineering & Analytics,Fixed,103846.75,,1
+OPX00158,2026-02-01,Salaries,Ops & Customer Support,Fixed,78172.56,,1
+OPX00159,2026-02-01,Rent & Warehousing,Mumbai Office & Central WH,Fixed,49536.64,,1
+OPX00160,2026-02-01,Rent & Warehousing,Delhi Hub 3PL Retainer,Fixed,30753.86,,1
+OPX00161,2026-02-01,Software & SaaS,"E-commerce, ERP & Analytics Stack",Fixed,35204.58,,1
+OPX00162,2026-02-01,Software & SaaS,"CRM, WhatsApp & Email Tools",Fixed,20754.47,,1
+OPX00163,2026-02-01,Agency & Creative Retainers,Design & Video Production,Fixed,28179.71,,1
+OPX00164,2026-02-01,"Legal, Audit & Compliance","GST, CA & Lab Testing",Fixed,11964.2,,1
+OPX00165,2026-02-01,Other Overhead,"Utilities, Insurance & Misc",Fixed,11389.89,,1
+OPX00166,2026-03-01,Salaries,Leadership & Product,Fixed,144606.46,,1
+OPX00167,2026-03-01,Salaries,Brand & Marketing Team,Fixed,116735.85,,1
+OPX00168,2026-03-01,Salaries,Engineering & Analytics,Fixed,103657.05,,1
+OPX00169,2026-03-01,Salaries,Ops & Customer Support,Fixed,78130.23,,1
+OPX00170,2026-03-01,Rent & Warehousing,Mumbai Office & Central WH,Fixed,49736.71,,1
+OPX00171,2026-03-01,Rent & Warehousing,Delhi Hub 3PL Retainer,Fixed,31042.9,,1
+OPX00172,2026-03-01,Software & SaaS,"E-commerce, ERP & Analytics Stack",Fixed,35201.45,,1
+OPX00173,2026-03-01,Software & SaaS,"CRM, WhatsApp & Email Tools",Fixed,20602.44,,1
+OPX00174,2026-03-01,Agency & Creative Retainers,Design & Video Production,Fixed,28176.49,,1
+OPX00175,2026-03-01,"Legal, Audit & Compliance","GST, CA & Lab Testing",Fixed,12165.97,,1
+OPX00176,2026-03-01,Other Overhead,"Utilities, Insurance & Misc",Fixed,11324.97,,1
+OPX00177,2026-04-01,Salaries,Leadership & Product,Fixed,144511.62,,1
+OPX00178,2026-04-01,Salaries,Brand & Marketing Team,Fixed,116804.89,,1
+OPX00179,2026-04-01,Salaries,Engineering & Analytics,Fixed,105599.42,,1
+OPX00180,2026-04-01,Salaries,Ops & Customer Support,Fixed,80332.74,,1
+OPX00181,2026-04-01,Rent & Warehousing,Mumbai Office & Central WH,Fixed,50208.5,,1
+OPX00182,2026-04-01,Rent & Warehousing,Delhi Hub 3PL Retainer,Fixed,30770.71,,1
+OPX00183,2026-04-01,Software & SaaS,"E-commerce, ERP & Analytics Stack",Fixed,35582.42,,1
+OPX00184,2026-04-01,Software & SaaS,"CRM, WhatsApp & Email Tools",Fixed,20553.54,,1
+OPX00185,2026-04-01,Agency & Creative Retainers,Design & Video Production,Fixed,27959.96,,1
+OPX00186,2026-04-01,"Legal, Audit & Compliance","GST, CA & Lab Testing",Fixed,12214.51,,1
+OPX00187,2026-04-01,Other Overhead,"Utilities, Insurance & Misc",Fixed,11230.79,,1
+OPX00188,2026-05-01,Salaries,Leadership & Product,Fixed,143371.3,,1
+OPX00189,2026-05-01,Salaries,Brand & Marketing Team,Fixed,115453.66,,1
+OPX00190,2026-05-01,Salaries,Engineering & Analytics,Fixed,103827.24,,1
+OPX00191,2026-05-01,Salaries,Ops & Customer Support,Fixed,78349.16,,1
+OPX00192,2026-05-01,Rent & Warehousing,Mumbai Office & Central WH,Fixed,49599.16,,1
+OPX00193,2026-05-01,Rent & Warehousing,Delhi Hub 3PL Retainer,Fixed,31057.56,,1
+OPX00194,2026-05-01,Software & SaaS,"E-commerce, ERP & Analytics Stack",Fixed,35485.57,,1
+OPX00195,2026-05-01,Software & SaaS,"CRM, WhatsApp & Email Tools",Fixed,20646.38,,1
+OPX00196,2026-05-01,Agency & Creative Retainers,Design & Video Production,Fixed,28452.85,,1
+OPX00197,2026-05-01,"Legal, Audit & Compliance","GST, CA & Lab Testing",Fixed,12132.45,,1
+OPX00198,2026-05-01,Other Overhead,"Utilities, Insurance & Misc",Fixed,11453.51,,1
+OPX00199,2026-06-01,Salaries,Leadership & Product,Fixed,143562.42,,1
+OPX00200,2026-06-01,Salaries,Brand & Marketing Team,Fixed,118860.87,,1
+OPX00201,2026-06-01,Salaries,Engineering & Analytics,Fixed,103676.73,,1
+OPX00202,2026-06-01,Salaries,Ops & Customer Support,Fixed,78363.87,,1
+OPX00203,2026-06-01,Rent & Warehousing,Mumbai Office & Central WH,Fixed,50513.86,,1
+OPX00204,2026-06-01,Rent & Warehousing,Delhi Hub 3PL Retainer,Fixed,31408.06,,1
+OPX00205,2026-06-01,Software & SaaS,"E-commerce, ERP & Analytics Stack",Fixed,35439.63,,1
+OPX00206,2026-06-01,Software & SaaS,"CRM, WhatsApp & Email Tools",Fixed,20632.01,,1
+OPX00207,2026-06-01,Agency & Creative Retainers,Design & Video Production,Fixed,27814.17,,1
+OPX00208,2026-06-01,"Legal, Audit & Compliance","GST, CA & Lab Testing",Fixed,11873.93,,1
+OPX00209,2026-06-01,Other Overhead,"Utilities, Insurance & Misc",Fixed,11158.61,,1
+OPX00210,2026-07-01,Salaries,Leadership & Product,Fixed,153834.2,,1
+OPX00211,2026-07-01,Salaries,Brand & Marketing Team,Fixed,129730.08,,1
+OPX00212,2026-07-01,Salaries,Engineering & Analytics,Fixed,116721.11,,1
+OPX00213,2026-07-01,Salaries,Ops & Customer Support,Fixed,88772.24,,1
+OPX00214,2026-07-01,Rent & Warehousing,Mumbai Office & Central WH,Fixed,52173.44,,1
+OPX00215,2026-07-01,Rent & Warehousing,Delhi Hub 3PL Retainer,Fixed,36402.04,,1
+OPX00216,2026-07-01,Software & SaaS,"E-commerce, ERP & Analytics Stack",Fixed,39908.94,,1
+OPX00217,2026-07-01,Software & SaaS,"CRM, WhatsApp & Email Tools",Fixed,23049.92,,1
+OPX00218,2026-07-01,Agency & Creative Retainers,Design & Video Production,Fixed,31599.5,,1
+OPX00219,2026-07-01,"Legal, Audit & Compliance","GST, CA & Lab Testing",Fixed,13218.45,,1
+OPX00220,2026-07-01,Other Overhead,"Utilities, Insurance & Misc",Fixed,12424.32,,1
+OPX00221,2026-08-01,Salaries,Leadership & Product,Fixed,153744.4,,1
+OPX00222,2026-08-01,Salaries,Brand & Marketing Team,Fixed,129568.47,,1
+OPX00223,2026-08-01,Salaries,Engineering & Analytics,Fixed,116995.57,,1
+OPX00224,2026-08-01,Salaries,Ops & Customer Support,Fixed,88881.71,,1
+OPX00225,2026-08-01,Rent & Warehousing,Mumbai Office & Central WH,Fixed,52720.94,,1
+OPX00226,2026-08-01,Rent & Warehousing,Delhi Hub 3PL Retainer,Fixed,35609.69,,1
+OPX00227,2026-08-01,Software & SaaS,"E-commerce, ERP & Analytics Stack",Fixed,39997.36,,1
+OPX00228,2026-08-01,Software & SaaS,"CRM, WhatsApp & Email Tools",Fixed,23438.56,,1
+OPX00229,2026-08-01,Agency & Creative Retainers,Design & Video Production,Fixed,31370.7,,1
+OPX00230,2026-08-01,"Legal, Audit & Compliance","GST, CA & Lab Testing",Fixed,13127.5,,1
+OPX00231,2026-08-01,Other Overhead,"Utilities, Insurance & Misc",Fixed,12475.08,,1
+OPX00232,2026-09-01,Salaries,Leadership & Product,Fixed,152361.88,,1
+OPX00233,2026-09-01,Salaries,Brand & Marketing Team,Fixed,132221.2,,1
+OPX00234,2026-09-01,Salaries,Engineering & Analytics,Fixed,117303.35,,1
+OPX00235,2026-09-01,Salaries,Ops & Customer Support,Fixed,88829.14,,1
+OPX00236,2026-09-01,Rent & Warehousing,Mumbai Office & Central WH,Fixed,52405.81,,1
+OPX00237,2026-09-01,Rent & Warehousing,Delhi Hub 3PL Retainer,Fixed,35701.33,,1
+OPX00238,2026-09-01,Software & SaaS,"E-commerce, ERP & Analytics Stack",Fixed,39962.22,,1
+OPX00239,2026-09-01,Software & SaaS,"CRM, WhatsApp & Email Tools",Fixed,23462.83,,1
+OPX00240,2026-09-01,Agency & Creative Retainers,Design & Video Production,Fixed,31715.45,,1
+OPX00241,2026-09-01,"Legal, Audit & Compliance","GST, CA & Lab Testing",Fixed,12860.15,,1
+OPX00242,2026-09-01,Other Overhead,"Utilities, Insurance & Misc",Fixed,12552.34,,1
+OPX00243,2026-10-01,Salaries,Leadership & Product,Fixed,154315.55,,1
+OPX00244,2026-10-01,Salaries,Brand & Marketing Team,Fixed,130877.06,,1
+OPX00245,2026-10-01,Salaries,Engineering & Analytics,Fixed,117779.38,,1
+OPX00246,2026-10-01,Salaries,Ops & Customer Support,Fixed,87528.05,,1
+OPX00247,2026-10-01,Rent & Warehousing,Mumbai Office & Central WH,Fixed,52139.23,,1
+OPX00248,2026-10-01,Rent & Warehousing,Delhi Hub 3PL Retainer,Fixed,35530.0,,1
+OPX00249,2026-10-01,Software & SaaS,"E-commerce, ERP & Analytics Stack",Fixed,39768.36,,1
+OPX00250,2026-10-01,Software & SaaS,"CRM, WhatsApp & Email Tools",Fixed,23097.7,,1
+OPX00251,2026-10-01,Agency & Creative Retainers,Design & Video Production,Fixed,31289.52,,1
+OPX00252,2026-10-01,"Legal, Audit & Compliance","GST, CA & Lab Testing",Fixed,13029.08,,1
+OPX00253,2026-10-01,Other Overhead,"Utilities, Insurance & Misc",Fixed,12523.97,,1
+OPX00254,2026-11-01,Salaries,Leadership & Product,Fixed,154734.13,Annual appraisal & product lead hire,1
+OPX00255,2026-11-01,Salaries,Brand & Marketing Team,Fixed,131148.41,Added performance marketer,1
+OPX00256,2026-11-01,Salaries,Engineering & Analytics,Fixed,119312.29,BI analyst & Shopify dev,1
+OPX00257,2026-11-01,Salaries,Ops & Customer Support,Fixed,88057.56,Added CS reps for Diwali volume,1
+OPX00258,2026-11-01,Rent & Warehousing,Mumbai Office & Central WH,Fixed,52420.39,Lease escalation,1
+OPX00259,2026-11-01,Rent & Warehousing,Delhi Hub 3PL Retainer,Fixed,36229.3,Expanded North Hub Sep 2025,1
+OPX00260,2026-11-01,Software & SaaS,"E-commerce, ERP & Analytics Stack",Fixed,39615.85,Added BI & WMS tier Jan 2026,1
+OPX00261,2026-11-01,Software & SaaS,"CRM, WhatsApp & Email Tools",Fixed,23183.9,Scaled contact list,1
+OPX00262,2026-11-01,Agency & Creative Retainers,Design & Video Production,Fixed,31816.18,UGC editing retainer,1
+OPX00263,2026-11-01,"Legal, Audit & Compliance","GST, CA & Lab Testing",Fixed,12874.43,Statutory compliance,1
+OPX00264,2026-11-01,Other Overhead,"Utilities, Insurance & Misc",Fixed,12412.03,Office & transit insurance,1

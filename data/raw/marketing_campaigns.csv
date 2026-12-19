@@ -1,0 +1,49 @@
+campaign_id,campaign_name,channel,sales_channel_target,objective,target_segment,start_date,end_date,is_discount_led,promo_code,is_synthetic
+CMP_ORG,Organic & Direct Traffic,Organic/Direct,All,Organic,All India,2024-01-01,,0,,1
+CMP001,Meta Evergreen Prospecting — Serums,Meta,Website,Prospecting,Gen Z Tier-1,2024-12-01,,0,,1
+CMP002,Meta Evergreen Retargeting — DPA,Meta,Website,Retargeting,Site Visitors,2024-12-01,,1,COMEBACK15,1
+CMP003,Meta Broad India — Reels UGC,Meta,Website,Prospecting,Millennial Skincare,2024-12-01,,0,,1
+CMP004,Meta Tier-2 Growth Push 2025,Meta,Website,Prospecting,Tier-2 Youth,2025-04-01,2025-11-30,1,VELORA20,1
+CMP005,Meta Tier-2 Aggressive Scale 2026,Meta,Website,Prospecting,Tier-2 Broad,2026-01-01,2026-11-30,1,NEW25,1
+CMP006,Meta Summer SPF Push 2025,Meta,Website,Prospecting,Broad India,2025-03-01,2025-06-30,1,SUN20,1
+CMP007,Meta Summer SPF Push 2026,Meta,Website,Prospecting,Broad India,2026-03-01,2026-06-30,1,SUN25,1
+CMP008,Meta Festive Glow Sale 2024,Meta,Website,Festive Promo,Broad India,2024-12-15,2024-12-31,1,EOY25,1
+CMP009,Meta Diwali Dhamaka 2025,Meta,Website,Festive Promo,Broad India,2025-10-01,2025-11-15,1,DIWALI30,1
+CMP010,Meta Diwali Mega Sale 2026,Meta,Website,Festive Promo,Broad India,2026-10-01,2026-11-15,1,DIWALI35,1
+CMP011,Meta Independence Sale 2025,Meta,Website,Festive Promo,Broad India,2025-08-05,2025-08-20,1,AZADI25,1
+CMP012,Meta Independence Sale 2026,Meta,Website,Festive Promo,Broad India,2026-08-05,2026-08-20,1,AZADI25,1
+CMP013,Meta QComm Instant Awareness 2025,Meta,Quick-Commerce,QComm Visibility,Tier-1 Metro,2025-05-01,2025-11-30,0,,1
+CMP014,Meta QComm Rapid Scale 2026,Meta,Quick-Commerce,QComm Visibility,Tier-1 Metro,2025-12-01,2026-11-30,1,FAST15,1
+CMP015,Google Brand Search Evergreen,Google,Website,Brand Search,High Intent,2024-12-01,,0,,1
+CMP016,Google Non-Brand Serums,Google,Website,Non-Brand Search,Skin Concern,2024-12-01,,0,,1
+CMP017,Google Non-Brand Sunscreens,Google,Website,Non-Brand Search,SPF Seekers,2024-12-01,,0,,1
+CMP018,Google Shopping PMax,Google,Website,Prospecting,Broad Intent,2025-01-15,,0,,1
+CMP019,Google Mktpl Sponsored Search Y1,Google,Marketplace,Non-Brand Search,Marketplace Buyers,2024-12-01,2025-11-30,0,,1
+CMP020,Google Mktpl Sponsored Search Y2,Google,Marketplace,Non-Brand Search,Marketplace Buyers,2025-12-01,2026-11-30,0,,1
+CMP021,Google Festive Search 2025,Google,Website,Festive Promo,High Intent,2025-10-01,2025-11-15,1,GLOW20,1
+CMP022,Google Festive Search 2026,Google,Website,Festive Promo,High Intent,2026-10-01,2026-11-15,1,GLOW20,1
+CMP023,Google QComm Search Keywords Y1,Google,Quick-Commerce,QComm Visibility,Tier-1 Metro,2024-12-01,2025-11-30,0,,1
+CMP024,Google QComm Search Keywords Y2,Google,Quick-Commerce,QComm Visibility,Tier-1 Metro,2025-12-01,2026-11-30,0,,1
+CMP025,Google Barrier Launch Search,Google,Website,Non-Brand Search,Dry Skin,2025-03-01,2026-02-28,0,,1
+CMP026,Influencers Micro Tier-1 Evergreen,Influencers,Website,Creator Drop,Gen Z Tier-1,2024-12-01,,0,GLOWCREW10,1
+CMP027,Influencers Macro Derm Creators 2025,Influencers,Website,Creator Drop,Millennial Skincare,2025-01-01,2025-11-30,1,DERM15,1
+CMP028,Influencers Macro Derm Creators 2026,Influencers,Website,Creator Drop,Millennial Skincare,2025-12-01,2026-11-30,1,DERM20,1
+CMP029,Influencers Summer SPF Reels 2025,Influencers,Website,Creator Drop,Gen Z India,2025-03-15,2025-06-15,1,SPFSQUAD,1
+CMP030,Influencers Summer SPF Reels 2026,Influencers,Website,Creator Drop,Gen Z India,2026-03-15,2026-06-15,1,SPFSQUAD,1
+CMP031,Influencers Monsoon Routine 2025,Influencers,Website,Creator Drop,Oily Skin,2025-07-01,2025-09-15,0,MONSOON10,1
+CMP032,Influencers Monsoon Routine 2026,Influencers,Website,Creator Drop,Oily Skin,2026-07-01,2026-09-15,0,MONSOON10,1
+CMP033,Influencers Diwali Gifting 2025,Influencers,Website,Festive Promo,Broad India,2025-10-05,2025-11-10,1,FESTIVE25,1
+CMP034,Influencers Diwali Gifting 2026,Influencers,Website,Festive Promo,Broad India,2026-10-05,2026-11-10,1,FESTIVE25,1
+CMP035,Influencers QComm 10-Min Challenge,Influencers,Quick-Commerce,QComm Visibility,Gen Z Tier-1,2025-09-01,2026-11-30,0,,1
+CMP036,Influencers Mktpl Pink Event,Influencers,Marketplace,Festive Promo,Marketplace Buyers,2025-11-01,2026-11-30,1,PINK20,1
+CMP037,Affiliates Coupon Aggregators Y1,Affiliates,Website,Affiliate,Deal Hunters,2024-12-01,2025-11-30,1,SAVE25,1
+CMP038,Affiliates Coupon Aggregators Y2,Affiliates,Website,Affiliate,Deal Hunters,2025-12-01,2026-11-30,1,SAVE30,1
+CMP039,Affiliates Cashback Partners,Affiliates,Website,Affiliate,Price Sensitive,2024-12-01,,1,CASH30,1
+CMP040,Affiliates Editorial Beauty Lists,Affiliates,Marketplace,Affiliate,Research Buyers,2024-12-01,,0,,1
+CMP041,Affiliates Student Discount Portal,Affiliates,Website,Affiliate,Gen Z Students,2025-02-01,,1,CAMPUS25,1
+CMP042,Affiliates Festive Mega Code 2025,Affiliates,Website,Festive Promo,Deal Hunters,2025-10-01,2025-11-15,1,MEGA35,1
+CMP043,Affiliates Festive Mega Code 2026,Affiliates,Website,Festive Promo,Deal Hunters,2026-10-01,2026-11-15,1,MEGA35,1
+CMP044,Affiliates Mktpl Clearance Push,Affiliates,Marketplace,Affiliate,Deal Hunters,2025-06-01,2026-11-30,1,CLEAR30,1
+CMP045,Meta Marketplace Retargeting Y1,Meta,Marketplace,Retargeting,Marketplace Buyers,2024-12-01,2025-11-30,1,MKT15,1
+CMP046,Meta Marketplace Festive & Always-On Y2,Meta,Marketplace,Prospecting,Marketplace Buyers,2025-12-01,2026-11-30,1,MKT20,1
+CMP047,Influencers Marketplace Storefront Push,Influencers,Marketplace,Creator Drop,Marketplace Buyers,2024-12-01,,0,,1

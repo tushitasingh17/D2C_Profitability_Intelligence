@@ -1,0 +1,50 @@
+{
+  "synthetic_disclaimer": "SYNTHETIC DATA, NOT REAL COMPANY RESULTS.",
+  "seed": 42,
+  "window_start": "2024-12-01",
+  "window_end": "2026-11-30",
+  "row_counts": {
+    "products": 36,
+    "marketing_campaigns": 48,
+    "customers": 40000,
+    "customer_acquisition": 40000,
+    "orders": 77846,
+    "order_items": 145368,
+    "marketing_spend": 16208,
+    "deliveries": 76188,
+    "returns": 4649,
+    "payment_transactions": 85679,
+    "inventory": 2535,
+    "operating_costs": 264
+  },
+  "dq_injections": {
+    "customers": {
+      "age_group_nulls": 2400,
+      "gender_nulls": 1600,
+      "pincode_nulls": 1200,
+      "state_nulls": 200,
+      "city_variants": 1000
+    },
+    "customer_acquisition": {
+      "utm_source_nulls": 2000
+    },
+    "orders": {
+      "shipping_city_variants": 1946,
+      "shipping_state_nulls": 233,
+      "discount_placeholder_strings": 622,
+      "header_1inr_rounding_drift": 389
+    },
+    "duplicates": {
+      "order_items": 217,
+      "marketing_spend": 32,
+      "payment_transactions": 85
+    },
+    "deliveries": {
+      "delivered_actual_date_nulls": 152
+    },
+    "returns": {
+      "pre_delivery_ticket_glitches": 4,
+      "goodwill_refunds_no_return": 76
+    }
+  }
+}

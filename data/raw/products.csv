@@ -1,0 +1,37 @@
+product_id,sku_code,product_name,category,sub_category,pack_size_ml_g,list_price,unit_cost,gst_rate,rto_resalable_pct,return_resalable_pct,weight_grams,launch_date,is_active,is_synthetic
+SKU001,VLR-SER-VITC-30,GlowBoost 10% Vitamin C Serum 30ml,Serums,Brightening Serum,30,949.0,155.0,0.18,0.85,0.0,105,2024-01-15,1,1
+SKU002,VLR-SER-NIAC-30,ClearPore 10% Niacinamide Serum 30ml,Serums,Pore Control Serum,30,749.0,130.0,0.18,0.85,0.0,100,2024-01-15,1,1
+SKU003,VLR-SER-CERM-30,BarrierFix 2% Ceramide + HA Serum 30ml,Serums,Repair Serum,30,999.0,172.0,0.18,0.85,0.0,108,2024-02-01,1,1
+SKU004,VLR-SER-HYAL-30,HydroDew 2% Hyaluronic Acid Serum 30ml,Serums,Hydrating Serum,30,799.0,140.0,0.18,0.85,0.0,100,2024-02-01,1,1
+SKU005,VLR-SER-PEPT-30,PeptideLift Firming Serum 30ml,Serums,Anti-Aging Serum,30,1299.0,218.0,0.18,0.85,0.0,115,2025-03-01,1,1
+SKU006,VLR-SER-RETN-30,NightGlow 0.3% Retinol Serum 30ml,Serums,Treatment Serum,30,1099.0,192.0,0.18,0.85,0.0,112,2024-03-10,1,1
+SKU007,VLR-SER-AZEL-30,CalmDrop Azelaic 10% Serum 30ml,Serums,Soothing Serum,30,849.0,155.0,0.18,0.85,0.0,102,2024-04-01,1,1
+SKU008,VLR-SER-EYE-15,BrightEye Peptide Under-Eye Serum 15ml,Serums,Eye Serum,15,649.0,128.0,0.18,0.85,0.0,80,2024-05-01,1,1
+SKU009,VLR-SER-ARBT-30,AlphaClear 2% Alpha Arbutin Serum 30ml,Serums,Brightening Serum,30,949.0,168.0,0.18,0.85,0.0,105,2025-07-01,1,1
+SKU010,VLR-SUN-AQUA-50,AquaShield Gel Sunscreen SPF 50 50g,Sunscreens,Gel Sunscreen,50,749.0,155.0,0.18,0.85,0.0,110,2024-01-15,1,1
+SKU011,VLR-SUN-TINT-50,MatteVelvet Tinted Sunscreen SPF 50 50g,Sunscreens,Tinted Sunscreen,50,799.0,182.0,0.18,0.85,0.0,115,2024-03-01,1,1
+SKU012,VLR-SUN-LOTN-100,DailyRay Lotion Sunscreen SPF 40 100g,Sunscreens,Lotion Sunscreen,100,549.0,185.0,0.18,0.85,0.0,185,2024-02-15,1,1
+SKU013,VLR-SUN-MIST-80,GlowMist Invisible Sunscreen Spray 80ml,Sunscreens,Spray Sunscreen,80,899.0,265.0,0.18,0.85,0.0,150,2025-04-01,1,1
+SKU014,VLR-SUN-MINR-50,LiteGuard Mineral Sunscreen SPF 50 50g,Sunscreens,Mineral Sunscreen,50,649.0,170.0,0.18,0.85,0.0,118,2024-04-15,1,1
+SKU015,VLR-SUN-MINI-20,PocketSun Mini Sunscreen SPF 50 20g,Sunscreens,Mini Sunscreen,20,299.0,98.0,0.18,0.85,0.0,75,2024-06-01,1,1
+SKU016,VLR-SUN-STCK-18,CoolStick Sunscreen SPF 50 18g,Sunscreens,Stick Sunscreen,18,599.0,162.0,0.18,0.85,0.0,88,2024-08-01,1,1
+SKU017,VLR-MOI-CERM-50,CloudLock Ceramide Moisturizer 50g,Moisturizers,Barrier Cream,50,749.0,150.0,0.18,0.85,0.0,130,2024-01-15,1,1
+SKU018,VLR-MOI-GEL-50,HydroGel Oil-Free Moisturizer 50g,Moisturizers,Gel Moisturizer,50,599.0,132.0,0.18,0.85,0.0,125,2024-01-15,1,1
+SKU019,VLR-MOI-OAT-50,VelvetCalm Oat Night Cream 50g,Moisturizers,Night Cream,50,799.0,175.0,0.18,0.85,0.0,140,2024-03-01,1,1
+SKU020,VLR-MOI-SQUL-100,DewRich Squalane Barrier Cream 100g,Moisturizers,Rich Cream,100,999.0,228.0,0.18,0.85,0.0,210,2024-04-01,1,1
+SKU021,VLR-MOI-LOTN-100,AquaWhisk Light Lotion 100ml,Moisturizers,Light Lotion,100,499.0,128.0,0.18,0.85,0.0,165,2024-02-01,1,1
+SKU022,VLR-MOI-ROSE-50,RoseBloom Glow Cream 50g,Moisturizers,Glow Cream,50,549.0,162.0,0.18,0.85,0.0,135,2024-01-20,1,1
+SKU023,VLR-MOI-MASK-50,SilkWhip Sleeping Mask 50g,Moisturizers,Sleeping Mask,50,849.0,230.0,0.18,0.85,0.0,148,2025-05-01,1,1
+SKU024,VLR-CLN-FOAM-100,GentleCloud Foaming Cleanser 100ml,Cleansers,Foaming Cleanser,100,399.0,95.0,0.18,0.85,0.0,155,2024-01-15,1,1
+SKU025,VLR-CLN-SALI-100,ClearZing 2% Salicylic Face Wash 100ml,Cleansers,Acne Cleanser,100,449.0,108.0,0.18,0.85,0.0,160,2024-01-15,1,1
+SKU026,VLR-CLN-VALU-250,MegaClean Gentle Cleanser Value 250ml,Cleansers,Value Cleanser,250,549.0,178.0,0.18,0.85,0.0,360,2024-03-01,1,1
+SKU027,VLR-CLN-MINI-50,TrialGlow Mini Cleanser 50ml,Cleansers,Mini Cleanser,50,249.0,86.0,0.18,0.85,0.0,100,2024-05-01,1,1
+SKU028,VLR-CLN-BALM-60,MeltAway Cleansing Balm 60g,Cleansers,Balm Cleanser,60,649.0,158.0,0.18,0.85,0.0,140,2024-04-01,1,1
+SKU029,VLR-CLN-OATS-100,OatSoothe Cream Cleanser 100ml,Cleansers,Cream Cleanser,100,429.0,106.0,0.18,0.85,0.0,155,2024-06-01,1,1
+SKU030,VLR-CLN-VITC-100,BrightWash Vitamin C Face Wash 100ml,Cleansers,Gel Cleanser,100,399.0,100.0,0.18,0.85,0.0,155,2024-07-01,1,1
+SKU031,VLR-CLN-CHAR-100,DetoxCharcoal Pore Cleanser 100ml,Cleansers,Clay Cleanser,100,379.0,102.0,0.18,0.85,0.0,160,2024-08-01,1,1
+SKU032,VLR-TON-HYDR-150,HydraMist Rose & Niacinamide Toner 150ml,Toners,Hydrating Toner,150,499.0,102.0,0.18,0.85,0.0,210,2024-01-15,1,1
+SKU033,VLR-TON-BHA-120,PoreClear 2% BHA Exfoliating Toner 120ml,Toners,Exfoliating Toner,120,599.0,128.0,0.18,0.85,0.0,180,2024-03-01,1,1
+SKU034,VLR-TON-RICE-150,RiceGlow Milky Hydrating Toner 150ml,Toners,Milky Toner,150,549.0,118.0,0.18,0.85,0.0,215,2024-04-15,1,1
+SKU035,VLR-TON-GRNT-150,CalmLeaf Green Tea Toner 150ml,Toners,Soothing Toner,150,449.0,125.0,0.18,0.85,0.0,210,2024-02-01,1,1
+SKU036,VLR-TON-WTCH-100,HerbalBalance Witch Hazel Mist 100ml,Toners,Astringent Toner,100,349.0,108.0,0.18,0.85,0.0,165,2024-02-01,1,1
