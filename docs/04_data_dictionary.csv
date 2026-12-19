@@ -1,0 +1,148 @@
+table_name,table_type,table_grain,column_name,data_type,nullable,key_type,default_value,allowed_values_or_constraint,business_meaning,dq_notes
+products,Dimension,1 row per SKU,product_id,VARCHAR(12),NO,PK,,"Pattern: SKU###",Unique SKU surrogate key,Clean
+products,Dimension,1 row per SKU,sku_code,VARCHAR(32),NO,UNIQUE,,"Unique ERP SKU code",Human-readable warehouse/ERP SKU code,Clean
+products,Dimension,1 row per SKU,product_name,VARCHAR(120),NO,,,"Non-empty",Consumer product name including pack size,Clean
+products,Dimension,1 row per SKU,category,VARCHAR(30),NO,,,"Cleansers; Serums; Moisturizers; Sunscreens; Toners",Top-level skincare category,Clean
+products,Dimension,1 row per SKU,sub_category,VARCHAR(40),NO,,,"Non-empty",Functional product sub-type,Clean
+products,Dimension,1 row per SKU,pack_size_ml_g,INT,NO,,,"> 0",Net content in ml or grams,Clean
+products,Dimension,1 row per SKU,list_price,DECIMAL(10,2),NO,,,"> 0",Current MRP in INR (GST-inclusive),Clean
+products,Dimension,1 row per SKU,unit_cost,DECIMAL(10,2),NO,,,"> 0 and < list_price",Current COGS (manufacturing + primary pack ex-GST),Clean
+products,Dimension,1 row per SKU,gst_rate,DECIMAL(5,4),NO,,0.1800,"0.0000 to 0.2800",Indian GST rate (HSN 3304 baseline 18%),Clean
+products,Dimension,1 row per SKU,rto_resalable_pct,DECIMAL(5,4),NO,,0.8500,"0.0000 to 1.0000",Share of unopened RTO COGS recovered to inventory,Clean
+products,Dimension,1 row per SKU,return_resalable_pct,DECIMAL(5,4),NO,,0.0000,"0.0000 to 1.0000",Share of opened customer return COGS recovered (0% hygiene rule),Clean
+products,Dimension,1 row per SKU,weight_grams,INT,NO,,,"> 0",Gross unit weight in grams (drives courier slab),Clean
+products,Dimension,1 row per SKU,launch_date,DATE,NO,,,"<= 2026-11-30",SKU launch date,Clean
+products,Dimension,1 row per SKU,is_active,TINYINT(1),NO,,1,"0; 1",1=active; 0=discontinued,Clean
+products,Dimension,1 row per SKU,is_synthetic,TINYINT(1),NO,,1,"1",Synthetic-data marker flag,Clean
+marketing_campaigns,Dimension,1 row per campaign,campaign_id,VARCHAR(16),NO,PK,,"CMP### or CMP_ORG",Unique campaign identifier (CMP_ORG=organic sentinel),Clean
+marketing_campaigns,Dimension,1 row per campaign,campaign_name,VARCHAR(120),NO,,,"Non-empty",Descriptive campaign name,Clean
+marketing_campaigns,Dimension,1 row per campaign,channel,VARCHAR(30),NO,,,"Meta; Google; Influencers; Affiliates; Organic/Direct",Marketing channel,Clean
+marketing_campaigns,Dimension,1 row per campaign,sales_channel_target,VARCHAR(30),NO,,,"Website; Marketplace; Quick-Commerce; All",Sales channel targeted by spend,Clean
+marketing_campaigns,Dimension,1 row per campaign,objective,VARCHAR(30),NO,,,"Prospecting; Retargeting; Brand Search; Non-Brand Search; Festive Promo; Creator Drop; Affiliate; QComm Visibility; Organic",Campaign funnel objective,Clean
+marketing_campaigns,Dimension,1 row per campaign,target_segment,VARCHAR(40),NO,,,"Non-empty",Intended audience segment,Clean
+marketing_campaigns,Dimension,1 row per campaign,start_date,DATE,NO,,,"Valid date",Campaign start date,Clean
+marketing_campaigns,Dimension,1 row per campaign,end_date,DATE,YES,,NULL,"NULL or >= start_date",Campaign end date (NULL=evergreen),Clean
+marketing_campaigns,Dimension,1 row per campaign,is_discount_led,TINYINT(1),NO,,0,"0; 1",1=discount/coupon-driven campaign,Clean
+marketing_campaigns,Dimension,1 row per campaign,promo_code,VARCHAR(30),YES,,NULL,"Coupon code or NULL",Associated promo code,Raw may have whitespace/case variance
+marketing_campaigns,Dimension,1 row per campaign,is_synthetic,TINYINT(1),NO,,1,"1",Synthetic-data marker flag,Clean
+customers,Dimension,1 row per customer,customer_id,VARCHAR(16),NO,PK,,"CUST######",Unique customer identifier,Clean
+customers,Dimension,1 row per customer,signup_date,DATE,NO,,,"Valid date <= 2026-11-30",Customer account/first-seen date,Clean
+customers,Dimension,1 row per customer,age_group,VARCHAR(16),YES,,NULL,"18-24; 25-30; 31-35; 36+",Customer age bracket,~6% NULL injected in raw
+customers,Dimension,1 row per customer,gender,VARCHAR(20),YES,,NULL,"Female; Male; Non-Binary; Prefer not to say",Self-reported gender,~4% NULL injected in raw
+customers,Dimension,1 row per customer,city,VARCHAR(60),YES,,NULL,"Indian city names",Customer home city,~2.5% inconsistent spellings/casing in raw
+customers,Dimension,1 row per customer,state,VARCHAR(60),YES,,NULL,"Indian states/UTs",Customer state,~0.5% NULL in raw
+customers,Dimension,1 row per customer,city_tier,VARCHAR(10),NO,,,"Tier-1; Tier-2; Tier-3",Indian city tier classification,Clean
+customers,Dimension,1 row per customer,pincode,VARCHAR(10),YES,,NULL,"6-digit Indian PIN",Customer postal code,~3% NULL in raw
+customers,Dimension,1 row per customer,is_email_opted_in,TINYINT(1),NO,,1,"0; 1",CRM email/WhatsApp opt-in flag,Clean
+customers,Dimension,1 row per customer,is_synthetic,TINYINT(1),NO,,1,"1",Synthetic-data marker flag,Clean
+customer_acquisition,Bridge/Fact,1 row per acquired customer,customer_id,VARCHAR(16),NO,PK/FK,,"FK -> customers.customer_id",Acquired customer identifier,Clean
+customer_acquisition,Bridge/Fact,1 row per acquired customer,first_order_id,VARCHAR(16),YES,UNIQUE/FK,,"FK -> orders.order_id",Anchor to customer first placed order,Clean
+customer_acquisition,Bridge/Fact,1 row per acquired customer,acquisition_date,DATE,NO,,,"2024-12-01 to 2026-11-30",Date of first placed order (cohort anchor),Clean
+customer_acquisition,Bridge/Fact,1 row per acquired customer,acquisition_channel,VARCHAR(30),NO,,,"Meta; Google; Influencers; Affiliates; Organic/Direct",Attributed acquisition channel,Clean
+customer_acquisition,Bridge/Fact,1 row per acquired customer,campaign_id,VARCHAR(16),NO,FK,,"FK -> marketing_campaigns.campaign_id",Attributed acquisition campaign,Clean
+customer_acquisition,Bridge/Fact,1 row per acquired customer,acquisition_sales_channel,VARCHAR(30),NO,,,"Website; Marketplace; Quick-Commerce",Sales channel of Order 1,Clean
+customer_acquisition,Bridge/Fact,1 row per acquired customer,attributed_cac,DECIMAL(10,2),NO,,0.00,">= 0.00",Attributed paid CAC in INR (0.00 for Organic),Clean
+customer_acquisition,Bridge/Fact,1 row per acquired customer,attribution_model,VARCHAR(30),NO,,Last-Click 7d,"Last-Click 7d; 7d-Click 1d-View; UTM/Promo Code; Organic",Attribution window/model used,Clean
+customer_acquisition,Bridge/Fact,1 row per acquired customer,utm_source,VARCHAR(40),YES,,NULL,"UTM tag or NULL",Raw acquisition UTM source,~5% NULL/unknown in raw
+customer_acquisition,Bridge/Fact,1 row per acquired customer,is_synthetic,TINYINT(1),NO,,1,"1",Synthetic-data marker flag,Clean
+orders,Fact,1 row per order,order_id,VARCHAR(16),NO,PK,,"ORD#######",Unique order identifier,Clean
+orders,Fact,1 row per order,customer_id,VARCHAR(16),NO,FK,,"FK -> customers.customer_id",Customer placing the order,Clean
+orders,Fact,1 row per order,order_timestamp,DATETIME,NO,,,"2024-12-01 to 2026-11-30 23:59:59",Exact order placement timestamp,Clean
+orders,Fact,1 row per order,order_date,DATE,NO,,,"DATE(order_timestamp)",Indexed order calendar date,Clean
+orders,Fact,1 row per order,sales_channel,VARCHAR(30),NO,,,"Website; Marketplace; Quick-Commerce",Storefront channel,Clean
+orders,Fact,1 row per order,campaign_id,VARCHAR(16),YES,FK,,"FK -> marketing_campaigns.campaign_id",Last-touch attributed campaign for this order,Nullable for direct/unattributed repeats
+orders,Fact,1 row per order,payment_method,VARCHAR(20),NO,,,"UPI; Card; Wallet; NetBanking; COD",Payment tender type (non-COD=Prepaid),Clean
+orders,Fact,1 row per order,order_status,VARCHAR(20),NO,,,"Completed; Returned; RTO; Cancelled; Payment Failed",Order lifecycle outcome,Clean
+orders,Fact,1 row per order,discount_code,VARCHAR(30),YES,,NULL,"Coupon string or NULL",Promo code entered at checkout,~0.8% placeholder strings ('n/a','-') in raw
+orders,Fact,1 row per order,discount_type,VARCHAR(20),NO,,None,"None; First-Order; Festive Sale; Bundle; Coupon; Clearance; Flash Sale",Discount category,Clean
+orders,Fact,1 row per order,gmv,DECIMAL(12,2),NO,,,">= 0.00",Header MRP total incl. GST,Reconciles to order_items
+orders,Fact,1 row per order,discount_amount,DECIMAL(12,2),NO,,0.00,">= 0.00 and <= gmv",Header discount total incl. GST,~0.5% +/- Rs.1 rounding drift vs lines in raw
+orders,Fact,1 row per order,gross_revenue,DECIMAL(12,2),NO,,,">= 0.00 (gmv - discount_amount)",Header billed total incl. GST,~0.5% +/- Rs.1 rounding drift vs lines in raw
+orders,Fact,1 row per order,gst_amount,DECIMAL(12,2),NO,,,">= 0.00",Header embedded GST amount,Reconciles to order_items
+orders,Fact,1 row per order,channel_fee,DECIMAL(10,2),NO,,0.00,">= 0.00 (0 on Website)",Marketplace commission / Q-Comm platform margin,Clean
+orders,Fact,1 row per order,packaging_cost,DECIMAL(10,2),NO,,0.00,">= 0.00",Secondary box/bubble wrap/insert cost,0 on Cancelled/Payment Failed
+orders,Fact,1 row per order,shipping_city,VARCHAR(60),YES,,NULL,"Indian city names",Delivery city snapshot,~2.5% inconsistent spellings/casing in raw
+orders,Fact,1 row per order,shipping_state,VARCHAR(60),YES,,NULL,"Indian states/UTs",Delivery state snapshot,~0.3% NULL in raw
+orders,Fact,1 row per order,shipping_city_tier,VARCHAR(10),NO,,,"Tier-1; Tier-2; Tier-3",Delivery city tier,Clean
+orders,Fact,1 row per order,is_synthetic,TINYINT(1),NO,,1,"1",Synthetic-data marker flag,Clean
+order_items,Fact,1 row per (order_id, product_id),order_item_id,VARCHAR(20),NO,PK,,"OI########",Unique line-item ID,Clean
+order_items,Fact,1 row per (order_id, product_id),order_id,VARCHAR(16),NO,FK/UNIQUE,,"FK -> orders.order_id",Parent order identifier,~0.15% duplicate rows injected in raw CSV
+order_items,Fact,1 row per (order_id, product_id),product_id,VARCHAR(12),NO,FK/UNIQUE,,"FK -> products.product_id",Purchased SKU identifier,Clean
+order_items,Fact,1 row per (order_id, product_id),quantity,INT,NO,,,"> 0",Units purchased on this line,Clean
+order_items,Fact,1 row per (order_id, product_id),unit_list_price,DECIMAL(10,2),NO,,,"> 0",MRP snapshot incl. GST at order time,Clean
+order_items,Fact,1 row per (order_id, product_id),unit_cost,DECIMAL(10,2),NO,,,"> 0",COGS snapshot ex-GST at order time,Clean
+order_items,Fact,1 row per (order_id, product_id),gst_rate,DECIMAL(5,4),NO,,,"0.0000 to 0.2800",GST slab snapshot at order time,Clean
+order_items,Fact,1 row per (order_id, product_id),discount_amount,DECIMAL(10,2),NO,,0.00,">= 0.00",Line discount total incl. GST,Clean
+order_items,Fact,1 row per (order_id, product_id),discount_pct,DECIMAL(6,4),NO,,0.0000,"0.0000 to 1.0000",Line discount fraction of line GMV,Clean
+order_items,Fact,1 row per (order_id, product_id),gross_line_amount,DECIMAL(12,2),NO,,,">= 0.00",Line billed total incl. GST,Clean
+order_items,Fact,1 row per (order_id, product_id),gst_amount,DECIMAL(12,2),NO,,,">= 0.00",Line embedded GST amount,Clean
+order_items,Fact,1 row per (order_id, product_id),net_line_amount,DECIMAL(12,2),NO,,,">= 0.00",Placed Net Revenue ex-GST,Clean
+order_items,Fact,1 row per (order_id, product_id),is_synthetic,TINYINT(1),NO,,1,"1",Synthetic-data marker flag,Clean
+marketing_spend,Fact,1 row per (spend_date, campaign_id),spend_id,VARCHAR(20),NO,PK,,"MS######",Unique daily spend ID,Clean
+marketing_spend,Fact,1 row per (spend_date, campaign_id),spend_date,DATE,NO,UNIQUE,,"2024-12-01 to 2026-11-30",Date spend occurred,~0.2% duplicate rows injected in raw CSV
+marketing_spend,Fact,1 row per (spend_date, campaign_id),campaign_id,VARCHAR(16),NO,FK/UNIQUE,,"FK -> marketing_campaigns.campaign_id",Campaign ID,Clean
+marketing_spend,Fact,1 row per (spend_date, campaign_id),channel,VARCHAR(30),NO,,,"Matches marketing_campaigns.channel",Marketing channel copy for quick slices,Clean
+marketing_spend,Fact,1 row per (spend_date, campaign_id),spend,DECIMAL(12,2),NO,,,">= 0.00",Media/creator/affiliate spend ex-GST (INR),Clean
+marketing_spend,Fact,1 row per (spend_date, campaign_id),impressions,INT,NO,,0,">= 0",Ad impressions / estimated views,Clean
+marketing_spend,Fact,1 row per (spend_date, campaign_id),clicks,INT,NO,,0,">= 0 and <= impressions",Link clicks,Clean
+marketing_spend,Fact,1 row per (spend_date, campaign_id),platform_reported_conversions,INT,NO,,0,">= 0",Ad-platform self-reported conversions (over-attributed),Intentional realism bias
+marketing_spend,Fact,1 row per (spend_date, campaign_id),platform_reported_revenue,DECIMAL(14,2),NO,,0.00,">= 0.00",Ad-platform self-reported revenue (INR),Intentional realism bias
+marketing_spend,Fact,1 row per (spend_date, campaign_id),is_synthetic,TINYINT(1),NO,,1,"1",Synthetic-data marker flag,Clean
+deliveries,Fact,1 row per dispatched order,delivery_id,VARCHAR(16),NO,PK,,"DEL#######",Unique shipment ID,Clean
+deliveries,Fact,1 row per dispatched order,order_id,VARCHAR(16),NO,UNIQUE/FK,,"FK -> orders.order_id",Dispatched order ID,Clean
+deliveries,Fact,1 row per dispatched order,courier_partner,VARCHAR(30),NO,,,"Delhivery; BlueDart; Xpressbees; Ecom Express; Platform Fulfilled; Dark Store",Courier/fulfilment partner,Clean
+deliveries,Fact,1 row per dispatched order,shipping_zone,VARCHAR(20),NO,,,"Local; Regional; Metro; Rest of India; Northeast/JK",Indian courier zone slab,Clean
+deliveries,Fact,1 row per dispatched order,dispatch_date,DATE,NO,,,">= order_date",Handover date to courier,Clean
+deliveries,Fact,1 row per dispatched order,promised_delivery_date,DATE,NO,,,">= dispatch_date",Promised ETA date,Clean
+deliveries,Fact,1 row per dispatched order,actual_delivery_date,DATE,YES,,NULL,">= dispatch_date or NULL",Actual delivery date (NULL if RTO/Lost/In Transit),~0.2% NULL on Delivered rows in raw
+deliveries,Fact,1 row per dispatched order,delivery_status,VARCHAR(20),NO,,,"Delivered; RTO; Lost in Transit; In Transit",Final shipment status,Clean
+deliveries,Fact,1 row per dispatched order,rto_reason,VARCHAR(60),YES,,NULL,"RTO reason enum or NULL",Reason for RTO (populated only on RTO),Clean
+deliveries,Fact,1 row per dispatched order,shipping_cost,DECIMAL(10,2),NO,,,">= 0.00",Forward courier or inward pallet freight (ex-GST),Clean
+deliveries,Fact,1 row per dispatched order,reverse_shipping_cost,DECIMAL(10,2),NO,,0.00,">= 0.00",Reverse courier freight for RTO or customer return,Clean
+deliveries,Fact,1 row per dispatched order,weight_grams,INT,NO,,,"> 0",Billed parcel weight incl. secondary box,Clean
+deliveries,Fact,1 row per dispatched order,is_late,TINYINT(1),YES,,NULL,"0; 1; NULL",1 if delivered after promised date,Spikes in monsoon & Diwali
+deliveries,Fact,1 row per dispatched order,is_synthetic,TINYINT(1),NO,,1,"1",Synthetic-data marker flag,Clean
+returns,Fact,1 row per returned line/goodwill refund,return_id,VARCHAR(16),NO,PK,,"RET#######",Unique return record ID,Clean
+returns,Fact,1 row per returned line/goodwill refund,order_id,VARCHAR(16),NO,FK,,"FK -> orders.order_id",Parent order ID,Clean
+returns,Fact,1 row per returned line/goodwill refund,order_item_id,VARCHAR(20),YES,FK,,"FK -> order_items.order_item_id",Returned line ID (NULL for goodwill refunds),Intentional goodwill NULLs
+returns,Fact,1 row per returned line/goodwill refund,product_id,VARCHAR(12),NO,FK,,"FK -> products.product_id",Returned SKU ID,Clean
+returns,Fact,1 row per returned line/goodwill refund,return_request_date,DATE,NO,,,"Typically >= actual_delivery_date",Return initiation date,~0.1% pre-delivery ticketing glitches in raw
+returns,Fact,1 row per returned line/goodwill refund,refund_date,DATE,YES,,NULL,">= return_request_date or NULL",Refund processed date,Clean
+returns,Fact,1 row per returned line/goodwill refund,returned_quantity,INT,NO,,,"> 0",Units returned,Clean
+returns,Fact,1 row per returned line/goodwill refund,return_reason,VARCHAR(60),NO,,,"8-value return reason enum",Root-cause reason for return/refund,Clean
+returns,Fact,1 row per returned line/goodwill refund,refund_amount,DECIMAL(12,2),NO,,,">= 0.00",Refund amount incl. GST (reversed via Credit Note),Clean
+returns,Fact,1 row per returned line/goodwill refund,is_resalable,TINYINT(1),NO,,0,"0; 1",0=non-resalable opened skincare; 1=sealed error return,Clean
+returns,Fact,1 row per returned line/goodwill refund,return_status,VARCHAR(30),NO,,,"Refunded; Approved; Rejected; Goodwill Refund No Return",Return processing status,Clean
+returns,Fact,1 row per returned line/goodwill refund,is_synthetic,TINYINT(1),NO,,1,"1",Synthetic-data marker flag,Clean
+payment_transactions,Fact,1 row per payment/refund event,transaction_id,VARCHAR(20),NO,PK,,"PAY########",Unique transaction ID,Clean
+payment_transactions,Fact,1 row per payment/refund event,order_id,VARCHAR(16),NO,FK,,"FK -> orders.order_id",Associated order ID,Clean
+payment_transactions,Fact,1 row per payment/refund event,transaction_date,DATETIME,NO,,,"Valid timestamp",Transaction timestamp,~0.1% duplicate rows injected in raw CSV
+payment_transactions,Fact,1 row per payment/refund event,transaction_type,VARCHAR(20),NO,,,"Charge; COD Collection; Refund; Failed Attempt",Cash-flow event type (positive amount always),Clean
+payment_transactions,Fact,1 row per payment/refund event,payment_method,VARCHAR(20),NO,,,"UPI; Card; Wallet; NetBanking; COD",Payment tender type,Clean
+payment_transactions,Fact,1 row per payment/refund event,payment_gateway,VARCHAR(30),NO,,,"Razorpay; Cashfree; COD-3PL; Marketplace Settlement; QComm B2B",Processor/settlement rail,Clean
+payment_transactions,Fact,1 row per payment/refund event,amount,DECIMAL(12,2),NO,,,">= 0.00",Event value in INR incl. GST (always positive),Clean
+payment_transactions,Fact,1 row per payment/refund event,gateway_fee,DECIMAL(10,2),NO,,0.00,">= 0.00",PG % or COD handling fee ex-GST (non-refundable),Clean
+payment_transactions,Fact,1 row per payment/refund event,transaction_status,VARCHAR(20),NO,,,"Success; Failed; Pending",Settlement state,Clean
+payment_transactions,Fact,1 row per payment/refund event,settlement_date,DATE,YES,,NULL,">= DATE(transaction_date) or NULL",Bank settlement date (T+2/T+14/T+30),Clean
+payment_transactions,Fact,1 row per payment/refund event,is_synthetic,TINYINT(1),NO,,1,"1",Synthetic-data marker flag,Clean
+inventory,Fact,1 row per (snapshot_month, product_id, warehouse),inventory_id,VARCHAR(20),NO,PK,,"INV######",Unique monthly stock snapshot ID,Clean
+inventory,Fact,1 row per (snapshot_month, product_id, warehouse),snapshot_month,DATE,NO,UNIQUE,,"YYYY-MM-01",First day of reporting month,Clean
+inventory,Fact,1 row per (snapshot_month, product_id, warehouse),product_id,VARCHAR(12),NO,FK/UNIQUE,,"FK -> products.product_id",SKU ID,Clean
+inventory,Fact,1 row per (snapshot_month, product_id, warehouse),warehouse,VARCHAR(30),NO,UNIQUE,,"Mumbai Central; Delhi Hub; QComm Pool",Fulfilment node,Clean
+inventory,Fact,1 row per (snapshot_month, product_id, warehouse),opening_stock,INT,NO,,,">= 0",Opening units at month start,Clean
+inventory,Fact,1 row per (snapshot_month, product_id, warehouse),units_received,INT,NO,,,">= 0",Units manufactured/replenished,Clean
+inventory,Fact,1 row per (snapshot_month, product_id, warehouse),units_sold,INT,NO,,,">= 0",Units sold/dispatched,Clean
+inventory,Fact,1 row per (snapshot_month, product_id, warehouse),units_returned_resalable,INT,NO,,0,">= 0",Sealed RTO units restocked,Clean
+inventory,Fact,1 row per (snapshot_month, product_id, warehouse),units_damaged_expired,INT,NO,,0,">= 0",Transit damage and expiry write-offs,Clean
+inventory,Fact,1 row per (snapshot_month, product_id, warehouse),closing_stock,INT,NO,,,">= 0",Reconciled month-end units,Clean
+inventory,Fact,1 row per (snapshot_month, product_id, warehouse),stockout_days,INT,NO,,0,"0 to 31",Days out of stock during month,Clean
+inventory,Fact,1 row per (snapshot_month, product_id, warehouse),inventory_value_cost,DECIMAL(14,2),NO,,,">= 0.00",closing_stock * products.unit_cost (INR),Clean
+inventory,Fact,1 row per (snapshot_month, product_id, warehouse),is_synthetic,TINYINT(1),NO,,1,"1",Synthetic-data marker flag,Clean
+operating_costs,Fact,1 row per (cost_month, category, subcategory),cost_id,VARCHAR(16),NO,PK,,"OPX#####",Unique overhead entry ID,Clean
+operating_costs,Fact,1 row per (cost_month, category, subcategory),cost_month,DATE,NO,UNIQUE,,"YYYY-MM-01",First day of reporting month,Clean
+operating_costs,Fact,1 row per (cost_month, category, subcategory),cost_category,VARCHAR(40),NO,UNIQUE,,"6-value overhead enum",P&L overhead bucket,Clean
+operating_costs,Fact,1 row per (cost_month, category, subcategory),cost_subcategory,VARCHAR(60),NO,UNIQUE,,"Sub-line label",Granular cost centre,Clean
+operating_costs,Fact,1 row per (cost_month, category, subcategory),cost_type,VARCHAR(15),NO,,Fixed,"Fixed",Fixed classification for BEP/OpProfit,Clean
+operating_costs,Fact,1 row per (cost_month, category, subcategory),amount,DECIMAL(14,2),NO,,,">= 0.00",Monthly expense ex-GST (INR),Clean
+operating_costs,Fact,1 row per (cost_month, category, subcategory),notes,VARCHAR(200),YES,,NULL,"Free text",Notes on step-changes/hiring/leases,Clean
+operating_costs,Fact,1 row per (cost_month, category, subcategory),is_synthetic,TINYINT(1),NO,,1,"1",Synthetic-data marker flag,Clean
