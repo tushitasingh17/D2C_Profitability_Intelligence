@@ -1,0 +1,5 @@
+model,MAE (₹),RMSE (₹),R2,Spearman,ROC-AUC (HV),Top20% Profit Share %,Top20% Precision %
+B1: Global Mean,517.06,722.93,-0.0008,0.0,0.5,20.0,18.8
+B2: Segment Avg (Ch x Tier),469.9,693.05,0.0802,0.2818,0.6985,38.7,36.4
+B3: Rule Heuristic,495.4,709.96,0.0347,0.2242,0.6054,32.1,29.5
+B4: Simple Linear (5 feat),462.25,685.84,0.0992,0.3402,0.7255,42.1,39.2

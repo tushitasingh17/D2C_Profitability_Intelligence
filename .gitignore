@@ -7,3 +7,5 @@ __pycache__/
 .ipynb_checkpoints/
 .pytest_cache/
 data/processed/*.csv
+ml/models/*.joblib
+ml/data/ml_customer_dataset.csv

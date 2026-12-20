@@ -164,3 +164,10 @@
 - **Alternatives:** Cleaning ad hoc inside every notebook; imputing fake ages/genders/cities.
 - **Rationale:** Guarantees a single reusable calculation engine verified automatically by `pytest` (`4/4 passed`, `₹0.00` diff vs Excel and SQL!). Using `'Unknown'` avoids biasing demographic shares artificially.
 - **Assumptions / Revisit Trigger:** Note denominator nuance in `nb06` Test 1 (`all acquired <= May 2026` → `53.6%` vs `22.6%`) vs SQL `q08` (`>= 1 completed order` → `59.5%` vs `26.0%`) — document clearly wherever cited.
+
+### D-022 — Time-Based ML Split, Day-30 → D31–210 CM2 Target & Baseline Bar
+- **Module:** Module 7
+- **Decision:** Predict `future_cm2_d31_210` (next 180d pre-marketing CM2) at `t_pred = acq_date + 30d` across `26,658` uncensored customers (`<= 2026-05-04`) using a strict chronological split (`Train 2024-12–2025-11`, `Val 2025-12–2026-02-15`, `Test 2026-02-16–2026-05-04`). Fit `P80_train = ₹771.06`, encoders, and scalers strictly on Train. Benchmark 4 ML models against 4 simple baselines.
+- **Alternatives:** Random 80/20 split (leaks Year-2 promo/CAC drift!); predicting `future_gross_revenue` (rewards heavy discounters); predicting `CM3` (circular ad allocation).
+- **Rationale:** Zero right-censoring, zero feature/target overlap (`<=30d` vs `31–210d`), and realistic exposure of Year-2 calibration drift (`+₹43–73` over-prediction bias). Val-selected champion `HistGradientBoosting` beat Segment Avg on Test RMSE (`₹588` vs `₹599`) and Top-20% capture (`41.9%` vs `38.8%`), while `Ridge` stayed nearly tied (`42.1%`, AUC `0.725`).
+- **Assumptions / Revisit Trigger:** In production, address 180-day label latency via 90-day proxy targets and quarterly intercept recalibration.
