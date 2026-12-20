@@ -157,3 +157,10 @@
 - **Alternatives:** Raw count threshold (`>= 20` units).
 - **Rationale:** High-volume bestsellers (`SKU001` with 10,363 units, `0.43%` defect rate) accumulate >20 normal background defects, causing false positives; the rate threshold cleanly isolates `SKU006` (`1.97%` defect rate, ~4–5× background).
 - **Assumptions / Revisit Trigger:** Re-run `python python/build_excel.py` once `Velora_Excel_Analysis.xlsx` is closed in Microsoft Excel so the workbook reflects this update.
+
+### D-021 — Python Cleaning Pipeline (`data/processed/`), Shared `utils.py` & `pytest` Reconciliation
+- **Module:** Module 6
+- **Decision:** Keep `data/raw/` immutable; run `01_data_cleaning.ipynb` to deduplicate 334 exact duplicates, standardise Indian city aliases, fill missing demographics with `'Unknown'` (no fake imputation), convert placeholder promo strings to `NaN`, flag `is_missing_delivery_date` & `is_goodwill_no_return`, clamp rare pre-delivery ticket glitches, and save clean CSVs to `data/processed/`. Mirror Module 1 KPIs inside `python/utils.py` guarded by `python/tests/test_utils.py`.
+- **Alternatives:** Cleaning ad hoc inside every notebook; imputing fake ages/genders/cities.
+- **Rationale:** Guarantees a single reusable calculation engine verified automatically by `pytest` (`4/4 passed`, `₹0.00` diff vs Excel and SQL!). Using `'Unknown'` avoids biasing demographic shares artificially.
+- **Assumptions / Revisit Trigger:** Note denominator nuance in `nb06` Test 1 (`all acquired <= May 2026` → `53.6%` vs `22.6%`) vs SQL `q08` (`>= 1 completed order` → `59.5%` vs `26.0%`) — document clearly wherever cited.

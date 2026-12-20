@@ -1,0 +1,13 @@
+table,raw_rows,clean_rows,dups_after,nulls_before,nulls_after
+products,36,36,0,0,0
+marketing_campaigns,48,48,0,29,29
+customers,40000,40000,0,5400,0
+customer_acquisition,40000,40000,0,2000,0
+orders,77846,77846,0,63519,63701
+order_items,145368,145151,0,0,0
+marketing_spend,16208,16176,0,0,0
+deliveries,76188,76188,0,81333,81333
+returns,4649,4649,0,76,76
+payment_transactions,85679,85594,0,7738,7724
+inventory,2535,2535,0,0,0
+operating_costs,264,264,0,220,220

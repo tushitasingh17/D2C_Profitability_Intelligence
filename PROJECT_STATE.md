@@ -2,9 +2,9 @@
 
 > **SYNTHETIC DATA, NOT REAL COMPANY RESULTS.**
 
-- **Last Updated:** 2026-12-19 (Module 5)
-- **Current Module:** Module 5 — SQL Business Data Analysis (**Complete — at checkpoint**)
-- **Next Action:** Wait for user approval (`Approved. Proceed to Module 6.`).
+- **Last Updated:** 2026-12-20 (Module 6)
+- **Current Module:** Module 6 — Python Data Analysis (**Complete — at checkpoint**)
+- **Next Action:** Wait for user approval (`Approved. Proceed to Module 7.`).
 
 ## 11-Stage Module Checklist
 
@@ -15,27 +15,22 @@
 | 2 | Data architecture & dictionary | Done (Approved) | `docs/03_schema.md`, `docs/04_data_dictionary.{csv,md}`, `sql/schema.sql` (MySQL 8.0), `docs/05_erd.md`, `docs/06_synthetic_data_strategy.md`, `decision_log.md` (`D-011`–`D-016`) |
 | 3 | Synthetic data generation & validation | Done (Approved) | `python/generate_data.py`, `data/raw/*.csv` (12 tables + metadata + DQ log), `python/validate_data.py`, `docs/07_validation_report.md`, 5 realism charts, `docs/_answer_key.md` (hidden until M9), `D-017` |
 | 4 | Excel analysis | Done (Approved) | `python/build_excel.py`, `excel/Velora_Excel_Analysis.xlsx` (15 tabs, 3,841 live formulas, ₹0.00 diff), `docs/08_excel_walkthrough.md`, `D-018` |
-| 5 | SQL analysis | Done (awaiting review) | `sql/00_create_and_load.sql`, `python/load_mysql.py`, `data/velora_bi.db` (verification mirror), 6 views, beginner/inter/adv + `q01`–`q12`, `sql/99_reconciliation.sql` (11/11 PASS, ₹0.00 diff), `docs/09_sql_walkthrough.md`, `D-019`–`D-020` |
-| 6 | Python analysis | Pending | 6 notebooks in `python/notebooks/`, `python/utils.py`, `data/processed/`, `reports/figures/` |
+| 5 | SQL analysis | Done (Approved) | `sql/00_create_and_load.sql`, `python/load_mysql.py`, `data/velora_bi.db`, 6 views, queries + `q01`–`q12`, `99_reconciliation.sql` (11/11 PASS), `docs/09_sql_walkthrough.md`, `D-019`–`D-020` |
+| 6 | Python analysis | Done (awaiting review) | 6 executed notebooks (`01`–`06`), `python/utils.py`, `python/tests/test_utils.py` (`4/4 PASSED`), `data/processed/`, 10 charts in `reports/figures/m6_*.png`, `D-021` |
 | 7 | Machine learning | Pending | `docs/10_ml_problem_definition.md`, `ml/` notebooks & `src/`, `docs/11_ml_report.md` |
 | 8 | Power BI dashboard | Pending | `powerbi/` data model, DAX, dashboard spec, design guidelines, build guide, validation checklist, theme JSON (no `.pbix` automation) |
 | 9 | Business strategy & recommendations | Pending | `reports/Velora_Profitability_Report.md`, `reports/Founder_Briefing.md`, answer-key hit/miss audit |
 | 10 | GitHub, documentation & interview prep | Pending | Portfolio `README.md`, repo hygiene, `docs/12_interview_prep.md`, `docs/13_resume_and_linkedin.md`, completion checklist |
 
-## Done (Modules 0–5)
+## Done (Modules 0–6)
 
-- **Module 0:** Created repository skeleton, stub `README.md`, `PROJECT_STATE.md`, `requirements.txt`, `docs/decision_log.md` (`D-001`), `docs/_answer_key.md`.
-- **Module 1:** Created `docs/01_business_model.md` and `docs/02_kpi_definitions.md` (`D-002`–`D-010`).
-- **Module 2:** Created `docs/03_schema.md`, `docs/04_data_dictionary.{csv,md}`, `sql/schema.sql`, `docs/05_erd.md`, `docs/06_synthetic_data_strategy.md` (`D-011`–`D-016`).
-- **Module 3:** Generated & validated 12 raw synthetic CSVs (`SEED = 42`, 0 FAILs, 0 FLAGs), 5 proof-of-realism charts, `docs/07_validation_report.md`, and locked `docs/_answer_key.md` (`D-017`).
-- **Module 4:** Built `python/build_excel.py` → `excel/Velora_Excel_Analysis.xlsx` (15 tabs, **3,841 live formulas**, ₹0.00 diff) and `docs/08_excel_walkthrough.md` (`D-018`).
-- **Module 5:** Built MySQL 8.0 SQL layer (`sql/00_create_and_load.sql`, `sql/views/01_analytical_views.sql` [6 views], `beginner`/`intermediate`/`advanced` + `q01`–`q12`, `sql/99_reconciliation.sql`), `python/load_mysql.py`, clean Workbench CSVs (`data/processed/clean_for_mysql/`), SQLite verification mirror (`data/velora_bi.db`), and `docs/09_sql_walkthrough.md`. **11/11 reconciliation checks PASSED (`₹0.00` diff vs Excel!)**. Updated `q12` + `build_excel.py` to rate-based defect flag (`>= 1.2%`, `D-020`).
+- **Modules 0–5:** Repo skeleton, business model & KPIs (`D-001`–`D-010`), MySQL 8.0 schema/ERD/data dictionary (`D-011`–`D-016`), synthetic data & validation (`SEED = 42`, `D-017`), 15-tab Excel workbook (`D-018`), MySQL views/queries/loader + SQLite verification (`D-019`–`D-020`). **All pushed to GitHub (`8` clean commits).**
+- **Module 6:** Built `python/utils.py`, `python/tests/test_utils.py` (`4/4 PASSED`), and 6 executed Jupyter notebooks (`01_data_cleaning` → `06_statistical_tests`) writing clean data to `data/processed/` and 10 insight-titled charts to `reports/figures/m6_*.png` (`D-021`).
 
 ## Pending (Next Modules)
 
-- Close `Velora_Excel_Analysis.xlsx` and re-run `python python/build_excel.py` once to pull the `D-020` defect-rate formula update into the workbook.
-- Optionally run `sql/schema.sql` → `sql/00_create_and_load.sql` → `sql/views/01_analytical_views.sql` inside MySQL Workbench using `data/processed/clean_for_mysql/`.
-- Begin Module 6 (Python cleaning, EDA, cohorts, attribution, statistical tests, `python/utils.py`) upon approval.
+- Push Module 6 commit via Git Bash block provided in chat.
+- Begin Module 7 (`docs/10_ml_problem_definition.md`, `ml/` notebooks + `src/`, `docs/11_ml_report.md`) upon approval.
 
 ## Resolved Open Decisions
 
@@ -58,4 +53,5 @@
 - **2026-12-19 — Module 2:** Designed 12-table MySQL 8.0 schema, ERD, data dictionary (147 columns), strategy, DQ plan (`D-011`–`D-016`). Approved.
 - **2026-12-19 — Module 3:** Generated & validated 12 raw synthetic CSVs (`SEED = 42`), 5 charts, `docs/07_validation_report.md`, locked `docs/_answer_key.md` (`D-017`). Approved.
 - **2026-12-19 — Module 4:** Built 15-tab live-formula Excel workbook (`3,841` formulas, `₹0.00` diff) + walkthrough doc (`D-018`). Approved.
-- **2026-12-19 — Module 5:** Built MySQL 8.0 views/queries/loader + verified `11/11` reconciliations (`₹0.00` diff) on SQLite mirror (`D-019`–`D-020`). Stopped at Module 5 checkpoint.
+- **2026-12-19 — Module 5:** Built MySQL 8.0 views/queries/loader + verified `11/11` reconciliations (`₹0.00` diff) on SQLite mirror (`D-019`–`D-020`). Approved & pushed.
+- **2026-12-20 — Module 6:** Built `python/utils.py` (`pytest` `4/4 PASSED`), executed 6 notebooks (`01`–`06`), saved `data/processed/` + 10 charts (`D-021`). Stopped at Module 6 checkpoint.
